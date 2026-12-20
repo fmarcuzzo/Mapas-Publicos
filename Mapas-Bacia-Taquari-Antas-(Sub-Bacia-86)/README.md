@@ -1,0 +1,21 @@
+# Mapas-Bacia-Taquari-Antas-(Sub-Bacia-86)
+
+Mapas temáticos da bacia hidrográfica do rio Taquari-Antas (sub-bacia 86, Rio Grande do Sul), em folha A2 e 300 dpi, e a planilha com os dados de cada mapa (fórmulas ativas). Elaboração: Francisco F. N. Marcuzzo.
+
+Endereço desta pasta: https://github.com/fmarcuzzo/Mapas-P-blicos/tree/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29
+
+| Mapa | PNG | PDF |
+|---|---|---|
+| Mapa 01: localizacao | [PNG](Mapa_01_localizacao_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_01_localizacao_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
+| Mapa 02: drenagem strahler | [PNG](Mapa_02_drenagem_strahler_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_02_drenagem_strahler_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
+| Mapa 03: hipsometrico | [PNG](Mapa_03_hipsometrico_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_03_hipsometrico_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
+| Mapa 04: declividade | [PNG](Mapa_04_declividade_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_04_declividade_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
+| Mapa 05: orientacao vertentes | [PNG](Mapa_05_orientacao_vertentes_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_05_orientacao_vertentes_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
+| Mapa 06: geologico | [PNG](Mapa_06_geologico_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_06_geologico_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
+| Mapa 07: hidrogeologico | [PNG](Mapa_07_hidrogeologico_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_07_hidrogeologico_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
+| Mapa 08: hidrolitologico | [PNG](Mapa_08_hidrolitologico_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_08_hidrolitologico_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
+| Mapa 09: capacidade infiltracao | [PNG](Mapa_09_capacidade_infiltracao_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_09_capacidade_infiltracao_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
+
+Planilha: [Dados_dos_mapas_bacia_taquari_antas_sub-bacia_86_2026.xlsx](Dados_dos_mapas_bacia_taquari_antas_sub-bacia_86_2026.xlsx)
+
+![QR code desta pasta](qrcode_desta_pasta.png)

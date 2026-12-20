@@ -1,0 +1,50 @@
+Mapas Públicos / Mapas-Bacia-Taquari-Antas-(Sub-Bacia-86)
+
+Endereço público desta pasta (acesso livre, sem login e sem cadastro):
+https://github.com/fmarcuzzo/Mapas-P-blicos/tree/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29
+
+O QR code qrcode_desta_pasta.png, nesta mesma pasta, leva a este endereço.
+
+Download direto de cada arquivo (abra o link no navegador):
+- Dados_dos_mapas_bacia_taquari_antas_sub-bacia_86_2026.xlsx
+  https://github.com/fmarcuzzo/Mapas-P-blicos/raw/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Dados_dos_mapas_bacia_taquari_antas_sub-bacia_86_2026.xlsx
+- Mapa_01_localizacao_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf
+  https://github.com/fmarcuzzo/Mapas-P-blicos/raw/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapa_01_localizacao_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf
+- Mapa_01_localizacao_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png
+  https://github.com/fmarcuzzo/Mapas-P-blicos/raw/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapa_01_localizacao_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png
+- Mapa_02_drenagem_strahler_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf
+  https://github.com/fmarcuzzo/Mapas-P-blicos/raw/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapa_02_drenagem_strahler_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf
+- Mapa_02_drenagem_strahler_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png
+  https://github.com/fmarcuzzo/Mapas-P-blicos/raw/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapa_02_drenagem_strahler_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png
+- Mapa_03_hipsometrico_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf
+  https://github.com/fmarcuzzo/Mapas-P-blicos/raw/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapa_03_hipsometrico_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf
+- Mapa_03_hipsometrico_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png
+  https://github.com/fmarcuzzo/Mapas-P-blicos/raw/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapa_03_hipsometrico_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png
+- Mapa_04_declividade_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf
+  https://github.com/fmarcuzzo/Mapas-P-blicos/raw/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapa_04_declividade_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf
+- Mapa_04_declividade_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png
+  https://github.com/fmarcuzzo/Mapas-P-blicos/raw/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapa_04_declividade_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png
+- Mapa_05_orientacao_vertentes_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf
+  https://github.com/fmarcuzzo/Mapas-P-blicos/raw/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapa_05_orientacao_vertentes_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf
+- Mapa_05_orientacao_vertentes_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png
+  https://github.com/fmarcuzzo/Mapas-P-blicos/raw/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapa_05_orientacao_vertentes_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png
+- Mapa_06_geologico_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf
+  https://github.com/fmarcuzzo/Mapas-P-blicos/raw/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapa_06_geologico_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf
+- Mapa_06_geologico_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png
+  https://github.com/fmarcuzzo/Mapas-P-blicos/raw/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapa_06_geologico_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png
+- Mapa_07_hidrogeologico_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf
+  https://github.com/fmarcuzzo/Mapas-P-blicos/raw/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapa_07_hidrogeologico_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf
+- Mapa_07_hidrogeologico_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png
+  https://github.com/fmarcuzzo/Mapas-P-blicos/raw/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapa_07_hidrogeologico_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png
+- Mapa_08_hidrolitologico_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf
+  https://github.com/fmarcuzzo/Mapas-P-blicos/raw/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapa_08_hidrolitologico_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf
+- Mapa_08_hidrolitologico_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png
+  https://github.com/fmarcuzzo/Mapas-P-blicos/raw/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapa_08_hidrolitologico_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png
+- Mapa_09_capacidade_infiltracao_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf
+  https://github.com/fmarcuzzo/Mapas-P-blicos/raw/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapa_09_capacidade_infiltracao_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf
+- Mapa_09_capacidade_infiltracao_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png
+  https://github.com/fmarcuzzo/Mapas-P-blicos/raw/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapa_09_capacidade_infiltracao_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png
+
+Baixar o repositório inteiro (ZIP): https://github.com/fmarcuzzo/Mapas-P-blicos/archive/refs/heads/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29.zip
+
+Elaboração dos mapas: Francisco F. N. Marcuzzo. Fontes dos dados: ver as referências impressas em cada mapa.
