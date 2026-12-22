@@ -17,6 +17,7 @@ Endereço desta pasta: https://github.com/fmarcuzzo/Mapas-P-blicos/tree/Mapas-Ba
 | Mapa 09: capacidade infiltracao | [PNG](Mapa_09_capacidade_infiltracao_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_09_capacidade_infiltracao_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
 | Mapa 10: geomorfologico | [PNG](Mapa_10_geomorfologico_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_10_geomorfologico_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
 | Mapa 11: pedologico | [PNG](Mapa_11_pedologico_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_11_pedologico_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
+| Mapa 12: isoietal | [PNG](Mapa_12_isoietal_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_12_isoietal_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
 
 Planilha: [Dados_dos_mapas_bacia_taquari_antas_sub-bacia_86_2026.xlsx](Dados_dos_mapas_bacia_taquari_antas_sub-bacia_86_2026.xlsx)
 
