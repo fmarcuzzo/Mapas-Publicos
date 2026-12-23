@@ -68,6 +68,10 @@ Download direto de cada arquivo (abra o link no navegador):
   https://github.com/fmarcuzzo/Mapas-P-blicos/raw/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapa_16_suscetibilidade_erosao_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf
 - Mapa_16_suscetibilidade_erosao_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png
   https://github.com/fmarcuzzo/Mapas-P-blicos/raw/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapa_16_suscetibilidade_erosao_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png
+- Mapa_17_risco_inundacao_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf
+  https://github.com/fmarcuzzo/Mapas-P-blicos/raw/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapa_17_risco_inundacao_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf
+- Mapa_17_risco_inundacao_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png
+  https://github.com/fmarcuzzo/Mapas-P-blicos/raw/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapa_17_risco_inundacao_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png
 
 Baixar o repositório inteiro (ZIP): https://github.com/fmarcuzzo/Mapas-P-blicos/archive/refs/heads/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29.zip
 
