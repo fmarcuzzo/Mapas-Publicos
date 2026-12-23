@@ -23,6 +23,7 @@ Endereço desta pasta: https://github.com/fmarcuzzo/Mapas-P-blicos/tree/Mapas-Ba
 | Mapa 16: suscetibilidade erosao | [PNG](Mapa_16_suscetibilidade_erosao_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_16_suscetibilidade_erosao_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
 | Mapa 17: risco inundacao | [PNG](Mapa_17_risco_inundacao_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_17_risco_inundacao_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
 | Mapa 18: classificacao climatica koppen | [PNG](Mapa_18_classificacao_climatica_koppen_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_18_classificacao_climatica_koppen_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
+| Mapa 19: municipios | [PNG](Mapa_19_municipios_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_19_municipios_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
 
 Planilha: [Dados_dos_mapas_bacia_taquari_antas_sub-bacia_86_2026.xlsx](Dados_dos_mapas_bacia_taquari_antas_sub-bacia_86_2026.xlsx)
 
