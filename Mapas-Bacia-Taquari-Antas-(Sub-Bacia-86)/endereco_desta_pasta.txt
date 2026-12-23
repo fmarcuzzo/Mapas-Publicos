@@ -76,6 +76,10 @@ Download direto de cada arquivo (abra o link no navegador):
   https://github.com/fmarcuzzo/Mapas-P-blicos/raw/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapa_18_classificacao_climatica_koppen_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf
 - Mapa_18_classificacao_climatica_koppen_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png
   https://github.com/fmarcuzzo/Mapas-P-blicos/raw/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapa_18_classificacao_climatica_koppen_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png
+- Mapa_19_municipios_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf
+  https://github.com/fmarcuzzo/Mapas-P-blicos/raw/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapa_19_municipios_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf
+- Mapa_19_municipios_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png
+  https://github.com/fmarcuzzo/Mapas-P-blicos/raw/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapa_19_municipios_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png
 
 Baixar o repositório inteiro (ZIP): https://github.com/fmarcuzzo/Mapas-P-blicos/archive/refs/heads/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29.zip
 
