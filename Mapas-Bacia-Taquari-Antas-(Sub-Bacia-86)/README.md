@@ -20,6 +20,7 @@ Endereço desta pasta: https://github.com/fmarcuzzo/Mapas-P-blicos/tree/Mapas-Ba
 | Mapa 12: isoietal | [PNG](Mapa_12_isoietal_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_12_isoietal_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
 | Mapa 13: disponibilidade demanda hidrica | [PNG](Mapa_13_disponibilidade_demanda_hidrica_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_13_disponibilidade_demanda_hidrica_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
 | Mapa 15: areas preservacao permanente | [PNG](Mapa_15_areas_preservacao_permanente_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_15_areas_preservacao_permanente_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
+| Mapa 16: suscetibilidade erosao | [PNG](Mapa_16_suscetibilidade_erosao_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_16_suscetibilidade_erosao_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
 
 Planilha: [Dados_dos_mapas_bacia_taquari_antas_sub-bacia_86_2026.xlsx](Dados_dos_mapas_bacia_taquari_antas_sub-bacia_86_2026.xlsx)
 
