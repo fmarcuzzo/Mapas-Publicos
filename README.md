@@ -2,7 +2,7 @@
 
 Mapas e planilhas de dados de livre acesso. Elaboração: Francisco F. N. Marcuzzo.
 
-Endereço desta pasta: https://github.com/fmarcuzzo/Mapas-P-blicos
+Endereço desta pasta: https://github.com/fmarcuzzo/Mapas-Publicos
 
 ## Pastas
 

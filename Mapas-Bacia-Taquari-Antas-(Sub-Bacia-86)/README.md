@@ -2,7 +2,7 @@
 
 Mapas temáticos da bacia hidrográfica do rio Taquari-Antas (sub-bacia 86, Rio Grande do Sul), em folha A2 e 300 dpi, e a planilha com os dados de cada mapa (fórmulas ativas). Elaboração: Francisco F. N. Marcuzzo.
 
-Endereço desta pasta: https://github.com/fmarcuzzo/Mapas-P-blicos/tree/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29
+Endereço desta pasta: https://github.com/fmarcuzzo/Mapas-Publicos/tree/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29
 
 | Mapa | PNG | PDF |
 |---|---|---|
