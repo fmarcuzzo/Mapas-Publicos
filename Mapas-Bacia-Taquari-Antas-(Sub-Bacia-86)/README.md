@@ -19,6 +19,7 @@ Endereço desta pasta: https://github.com/fmarcuzzo/Mapas-Publicos/tree/Mapas-Ba
 | Mapa 11: pedologico | [PNG](Mapa_11_pedologico_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_11_pedologico_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
 | Mapa 12: isoietal | [PNG](Mapa_12_isoietal_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_12_isoietal_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
 | Mapa 13: disponibilidade demanda hidrica | [PNG](Mapa_13_disponibilidade_demanda_hidrica_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_13_disponibilidade_demanda_hidrica_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
+| Mapa 14: uso e ocupacao do solo | [PNG](Mapa_14_uso_e_ocupacao_do_solo_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_14_uso_e_ocupacao_do_solo_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
 | Mapa 15: areas preservacao permanente | [PNG](Mapa_15_areas_preservacao_permanente_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_15_areas_preservacao_permanente_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
 | Mapa 16: suscetibilidade erosao | [PNG](Mapa_16_suscetibilidade_erosao_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_16_suscetibilidade_erosao_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
 | Mapa 17: risco inundacao | [PNG](Mapa_17_risco_inundacao_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_17_risco_inundacao_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
@@ -26,6 +27,7 @@ Endereço desta pasta: https://github.com/fmarcuzzo/Mapas-Publicos/tree/Mapas-Ba
 | Mapa 19: municipios | [PNG](Mapa_19_municipios_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_19_municipios_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
 | Mapa 20: biomas | [PNG](Mapa_20_biomas_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_20_biomas_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
 | Mapa 21: ottocodificacao | [PNG](Mapa_21_ottocodificacao_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_21_ottocodificacao_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
+| Mapa 25: conflitos de uso em app | [PNG](Mapa_25_conflitos_de_uso_em_app_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_25_conflitos_de_uso_em_app_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
 
 Planilha: [Dados_dos_mapas_bacia_taquari_antas_sub-bacia_86_2026.xlsx](Dados_dos_mapas_bacia_taquari_antas_sub-bacia_86_2026.xlsx)
 
