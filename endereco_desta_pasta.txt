@@ -1,13 +1,13 @@
 Mapas Públicos
 
 Endereço público desta pasta (acesso livre, sem login e sem cadastro):
-https://github.com/fmarcuzzo/Mapas-P-blicos
+https://github.com/fmarcuzzo/Mapas-Publicos
 
 O QR code qrcode_desta_pasta.png, nesta mesma pasta, leva a este endereço.
 
 Subpastas:
-- Mapas-Bacia-Taquari-Antas-(Sub-Bacia-86): https://github.com/fmarcuzzo/Mapas-P-blicos/tree/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29
+- Mapas-Bacia-Taquari-Antas-(Sub-Bacia-86): https://github.com/fmarcuzzo/Mapas-Publicos/tree/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29
 
-Baixar o repositório inteiro (ZIP): https://github.com/fmarcuzzo/Mapas-P-blicos/archive/refs/heads/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29.zip
+Baixar o repositório inteiro (ZIP): https://github.com/fmarcuzzo/Mapas-Publicos/archive/refs/heads/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29.zip
 
 Elaboração dos mapas: Francisco F. N. Marcuzzo. Fontes dos dados: ver as referências impressas em cada mapa.
