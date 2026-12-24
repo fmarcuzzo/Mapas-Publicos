@@ -96,6 +96,10 @@ Download direto de cada arquivo (abra o link no navegador):
   https://github.com/fmarcuzzo/Mapas-Publicos/raw/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapa_22_usuarios_de_recursos_hidricos_cnarh_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf
 - Mapa_22_usuarios_de_recursos_hidricos_cnarh_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png
   https://github.com/fmarcuzzo/Mapas-Publicos/raw/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapa_22_usuarios_de_recursos_hidricos_cnarh_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png
+- Mapa_23_hidrografia_detalhada_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf
+  https://github.com/fmarcuzzo/Mapas-Publicos/raw/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapa_23_hidrografia_detalhada_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf
+- Mapa_23_hidrografia_detalhada_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png
+  https://github.com/fmarcuzzo/Mapas-Publicos/raw/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapa_23_hidrografia_detalhada_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png
 - Mapa_25_conflitos_de_uso_em_app_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf
   https://github.com/fmarcuzzo/Mapas-Publicos/raw/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapa_25_conflitos_de_uso_em_app_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf
 - Mapa_25_conflitos_de_uso_em_app_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png
