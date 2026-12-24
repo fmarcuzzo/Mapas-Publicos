@@ -29,6 +29,7 @@ Endereço desta pasta: https://github.com/fmarcuzzo/Mapas-Publicos/tree/Mapas-Ba
 | Mapa 21: ottocodificacao | [PNG](Mapa_21_ottocodificacao_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_21_ottocodificacao_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
 | Mapa 22: usuarios de recursos hidricos cnarh | [PNG](Mapa_22_usuarios_de_recursos_hidricos_cnarh_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_22_usuarios_de_recursos_hidricos_cnarh_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
 | Mapa 23: hidrografia detalhada | [PNG](Mapa_23_hidrografia_detalhada_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_23_hidrografia_detalhada_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
+| Mapa 24: estacoes sgb uhe pch areas de drenagem | [PNG](Mapa_24_estacoes_sgb_uhe_pch_areas_de_drenagem_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_24_estacoes_sgb_uhe_pch_areas_de_drenagem_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
 | Mapa 25: conflitos de uso em app | [PNG](Mapa_25_conflitos_de_uso_em_app_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_25_conflitos_de_uso_em_app_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
 
 Planilha: [Dados_dos_mapas_bacia_taquari_antas_sub-bacia_86_2026.xlsx](Dados_dos_mapas_bacia_taquari_antas_sub-bacia_86_2026.xlsx)
