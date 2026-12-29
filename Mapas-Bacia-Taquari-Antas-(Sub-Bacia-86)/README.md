@@ -33,6 +33,7 @@ Endereço desta pasta: https://github.com/fmarcuzzo/Mapas-Publicos/tree/Mapas-Ba
 | Mapa 25: conflitos de uso em app | [PNG](Mapa_25_conflitos_de_uso_em_app_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_25_conflitos_de_uso_em_app_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
 | Mapa 31: temperatura media do ar mensal e anual | [PNG](Mapa_31_temperatura_media_do_ar_mensal_e_anual_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_31_temperatura_media_do_ar_mensal_e_anual_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
 | Mapa 31.1: temperatura maxima do ar mensal e anual | [PNG](Mapa_31.1_temperatura_maxima_do_ar_mensal_e_anual_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_31.1_temperatura_maxima_do_ar_mensal_e_anual_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
+| Mapa 31.2: temperatura minima do ar mensal e anual | [PNG](Mapa_31.2_temperatura_minima_do_ar_mensal_e_anual_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_31.2_temperatura_minima_do_ar_mensal_e_anual_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
 | Mapa 32: chuva 96h cheias 2023 2024 estacoes e chirps | [PNG](Mapa_32_chuva_96h_cheias_2023_2024_estacoes_e_chirps_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_32_chuva_96h_cheias_2023_2024_estacoes_e_chirps_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
 
 Planilha: [Dados_dos_mapas_bacia_taquari_antas_sub-bacia_86_2026.xlsx](Dados_dos_mapas_bacia_taquari_antas_sub-bacia_86_2026.xlsx)
