@@ -31,6 +31,7 @@ Endereço desta pasta: https://github.com/fmarcuzzo/Mapas-Publicos/tree/Mapas-Ba
 | Mapa 23: hidrografia detalhada | [PNG](Mapa_23_hidrografia_detalhada_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_23_hidrografia_detalhada_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
 | Mapa 24: estacoes sgb uhe pch areas de drenagem | [PNG](Mapa_24_estacoes_sgb_uhe_pch_areas_de_drenagem_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_24_estacoes_sgb_uhe_pch_areas_de_drenagem_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
 | Mapa 25: conflitos de uso em app | [PNG](Mapa_25_conflitos_de_uso_em_app_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_25_conflitos_de_uso_em_app_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
+| Mapa 32: chuva 96h cheias 2023 2024 estacoes e chirps | [PNG](Mapa_32_chuva_96h_cheias_2023_2024_estacoes_e_chirps_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_32_chuva_96h_cheias_2023_2024_estacoes_e_chirps_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
 
 Planilha: [Dados_dos_mapas_bacia_taquari_antas_sub-bacia_86_2026.xlsx](Dados_dos_mapas_bacia_taquari_antas_sub-bacia_86_2026.xlsx)
 
