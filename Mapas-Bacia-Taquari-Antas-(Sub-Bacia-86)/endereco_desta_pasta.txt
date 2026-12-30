@@ -120,6 +120,10 @@ Download direto de cada arquivo (abra o link no navegador):
   https://github.com/fmarcuzzo/Mapas-Publicos/raw/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapa_27_hand_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf
 - Mapa_27_hand_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png
   https://github.com/fmarcuzzo/Mapas-Publicos/raw/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapa_27_hand_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png
+- Mapa_28_chuva_abril_maio_junho_e_ano_2024_estacoes_e_chirps_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf
+  https://github.com/fmarcuzzo/Mapas-Publicos/raw/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapa_28_chuva_abril_maio_junho_e_ano_2024_estacoes_e_chirps_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf
+- Mapa_28_chuva_abril_maio_junho_e_ano_2024_estacoes_e_chirps_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png
+  https://github.com/fmarcuzzo/Mapas-Publicos/raw/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapa_28_chuva_abril_maio_junho_e_ano_2024_estacoes_e_chirps_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png
 - Mapa_31_temperatura_media_do_ar_mensal_e_anual_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf
   https://github.com/fmarcuzzo/Mapas-Publicos/raw/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapas-Bacia-Taquari-Antas-%28Sub-Bacia-86%29/Mapa_31_temperatura_media_do_ar_mensal_e_anual_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf
 - Mapa_31_temperatura_media_do_ar_mensal_e_anual_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png
