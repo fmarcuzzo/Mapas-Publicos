@@ -18,6 +18,7 @@ Endereço desta pasta: https://github.com/fmarcuzzo/Mapas-Publicos/tree/Mapas-Ba
 | Mapa 10: geomorfologico | [PNG](Mapa_10_geomorfologico_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_10_geomorfologico_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
 | Mapa 11: pedologico | [PNG](Mapa_11_pedologico_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_11_pedologico_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
 | Mapa 12: isoietal | [PNG](Mapa_12_isoietal_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_12_isoietal_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
+| Mapa 12.1: isoietal chirps 1981 a 2025 | [PNG](Mapa_12.1_isoietal_chirps_1981_a_2025_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_12.1_isoietal_chirps_1981_a_2025_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
 | Mapa 13: disponibilidade demanda hidrica | [PNG](Mapa_13_disponibilidade_demanda_hidrica_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_13_disponibilidade_demanda_hidrica_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
 | Mapa 14: uso e ocupacao do solo | [PNG](Mapa_14_uso_e_ocupacao_do_solo_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_14_uso_e_ocupacao_do_solo_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
 | Mapa 15: areas preservacao permanente | [PNG](Mapa_15_areas_preservacao_permanente_bacia_taquari_antas_sub-bacia_86_2026_300dpi.png) | [PDF](Mapa_15_areas_preservacao_permanente_bacia_taquari_antas_sub-bacia_86_2026_300dpi.pdf) |
